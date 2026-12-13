@@ -1,5 +1,7 @@
 # Transcribing audio
 
+> **On lugas's VM:** no GPU is available, so the whisper-webgpu path below does not run. Use the local faster-whisper venv instead and convert its segments to the Caption JSON shape (see the House adaptation section in SKILL.md).
+
 To transcribe audio to generate captions in Remotion, use [`@remotion/whisper-webgpu`](https://www.remotion.dev/docs/whisper-webgpu.md).
 It runs Whisper locally on the GPU and works in both Node.js and the browser.
 
